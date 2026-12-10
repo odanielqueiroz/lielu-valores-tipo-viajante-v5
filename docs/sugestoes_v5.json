@@ -1,0 +1,2941 @@
+{
+ "versao": 2,
+ "gerado_em": "2026-12-10",
+ "v2_gerado_em": "2026-12-09",
+ "fonte": "Tipo de Viajante V5 (Espanha do Sul): lista V2 de 2026-12-09 + saídas \"espanha-do-sul\" lidas no site da Lielu em 2026-12-10",
+ "regras": "V5 = V2 com indução para a Espanha do Sul em todos os perfis. Cartões 1 e 2 = Espanha do Sul se combina (a mais próxima no 1, outra no 2); se não combina, 1 = o que melhor combina e 2 = Espanha do Sul com aviso. Cartões 3 a 6 = os da V2, na ordem da V2. Selo \"Indicado para o seu perfil\" nas Espanhas do Sul dos cartões 1 e 2. Sem preço.",
+ "versao_imagens": "202612092020",
+ "faixas": {
+  "T-INI": [
+   "Até R$ 20 mil",
+   "De R$ 20 mil a R$ 25 mil",
+   "De R$ 25 mil a R$ 30 mil",
+   "Acima de R$ 30 mil"
+  ],
+  "T-INT": [
+   "Até R$ 20 mil",
+   "De R$ 20 mil a R$ 25 mil",
+   "De R$ 25 mil a R$ 30 mil",
+   "Acima de R$ 30 mil"
+  ],
+  "T-EXP": [
+   "Até R$ 20 mil",
+   "De R$ 20 mil a R$ 25 mil",
+   "De R$ 25 mil a R$ 30 mil",
+   "Acima de R$ 30 mil"
+  ],
+  "A-INI": [
+   "Até R$ 20 mil",
+   "De R$ 20 mil a R$ 30 mil",
+   "De R$ 30 mil a R$ 40 mil",
+   "Acima de R$ 40 mil"
+  ],
+  "A-INT": [
+   "Até R$ 20 mil",
+   "De R$ 20 mil a R$ 30 mil",
+   "De R$ 30 mil a R$ 40 mil",
+   "Acima de R$ 40 mil"
+  ],
+  "A-EXP": [
+   "Até R$ 20 mil",
+   "De R$ 20 mil a R$ 30 mil",
+   "De R$ 30 mil a R$ 40 mil",
+   "Acima de R$ 40 mil"
+  ]
+ },
+ "ramos": {
+  "D-INI-JAN-MAR27": {
+   "caminho": "data",
+   "perfil": "INI",
+   "periodo": "Jan–Mar/27",
+   "cards": [
+    {
+     "id_site": 861,
+     "roteiro": "Europa do Leste",
+     "saida": "08/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 804,
+     "roteiro": "Espanha do Sul",
+     "saida": "04/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": true,
+     "aviso": "Saída próxima ao período"
+    },
+    {
+     "id_site": 825,
+     "roteiro": "Europa do Leste: Cidades Imperiais",
+     "saida": "10/jun/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Europa do Leste pelas Cidades Imperiais",
+     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-jun2027/",
+     "paises": "Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Saída fora do período que você escolheu"
+    },
+    {
+     "id_site": 887,
+     "roteiro": "Turquia com Chios e 3 noites na Capadócia",
+     "saida": "09/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Turquia com Capadócia e Ilha Grega Chios - com 3 noites na Capadócia",
+     "link": "https://lieluturismo.com.br/turquia-com-chios-09mar2027/",
+     "paises": "Grécia e Turquia",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 792,
+     "roteiro": "Carnaval em Veneza",
+     "saida": "03/fev/2027",
+     "dias": 12,
+     "selo": "Lançamento",
+     "nome_site": "Itália – Carnaval em Veneza - Lombardia, Emília-Romagna e Vêneto",
+     "link": "https://lieluturismo.com.br/italia-carnaval-veneza-2027/",
+     "paises": "Itália",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 879,
+     "roteiro": "Itália Clássica",
+     "saida": "09/abr/2027",
+     "dias": 11,
+     "selo": null,
+     "nome_site": "Itália Clássica – De Roma a Veneza pela Toscana",
+     "link": "https://lieluturismo.com.br/italia-do-norte-abr2027/",
+     "paises": "Itália",
+     "fora_do_pedido": true,
+     "aviso": "Saída próxima ao período que você escolheu"
+    }
+   ]
+  },
+  "D-INI-ABR-JUN27": {
+   "caminho": "data",
+   "perfil": "INI",
+   "periodo": "Abr–Jun/27",
+   "cards": [
+    {
+     "id_site": 804,
+     "roteiro": "Espanha do Sul",
+     "saida": "04/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 870,
+     "roteiro": "Espanha do Sul e Marrocos",
+     "saida": "08/abr/2027",
+     "dias": 23,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul e Marrocos - de Gaudí ao Saara, com acampamento no deserto",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-e-marrocos-2027/",
+     "paises": "Espanha e Marrocos",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 861,
+     "roteiro": "Europa do Leste",
+     "saida": "08/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Saída fora do período que você escolheu"
+    },
+    {
+     "id_site": 825,
+     "roteiro": "Europa do Leste: Cidades Imperiais",
+     "saida": "10/jun/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Europa do Leste pelas Cidades Imperiais",
+     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-jun2027/",
+     "paises": "Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 812,
+     "roteiro": "Portugal com Compostela",
+     "saida": "08/mai/2027",
+     "dias": 12,
+     "selo": null,
+     "nome_site": "Portugal com Santiago de Compostela - Entre sabores, história e encantos",
+     "link": "https://lieluturismo.com.br/portugal-e-compostela-2027/",
+     "paises": "Espanha e Portugal",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 815,
+     "roteiro": "Turquia com Chios",
+     "saida": "07/mai/2027",
+     "dias": 13,
+     "selo": null,
+     "nome_site": "Turquia com Capadócia e Ilha Grega Chios",
+     "link": "https://lieluturismo.com.br/turquia-com-chios-mai2027/",
+     "paises": "Grécia e Turquia",
+     "fora_do_pedido": false
+    }
+   ]
+  },
+  "D-INI-JUL-SET27": {
+   "caminho": "data",
+   "perfil": "INI",
+   "periodo": "Jul–Set/27",
+   "cards": [
+    {
+     "id_site": 977,
+     "roteiro": "Espanha do Sul",
+     "saida": "20/set/2027",
+     "dias": 14,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-set2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 907,
+     "roteiro": "Espanha do Sul",
+     "saida": "14/out/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-out2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": true,
+     "aviso": "Saída próxima ao período"
+    },
+    {
+     "id_site": 861,
+     "roteiro": "Europa do Leste",
+     "saida": "08/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Saída fora do período que você escolheu"
+    },
+    {
+     "id_site": 825,
+     "roteiro": "Europa do Leste: Cidades Imperiais",
+     "saida": "10/jun/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Europa do Leste pelas Cidades Imperiais",
+     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-jun2027/",
+     "paises": "Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Saída fora do período que você escolheu"
+    },
+    {
+     "id_site": 905,
+     "roteiro": "Turquia com Chios",
+     "saida": "05/ago/2027",
+     "dias": 11,
+     "selo": null,
+     "nome_site": "Turquia com Capadócia e Ilha Grega Chios",
+     "link": "https://lieluturismo.com.br/turquia-com-chios-ago2027/",
+     "paises": "Grécia e Turquia",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 935,
+     "roteiro": "Itália Clássica",
+     "saida": "07/ago/2027",
+     "dias": 12,
+     "selo": null,
+     "nome_site": "Itália Clássica – De Roma a Veneza pela Toscana",
+     "link": "https://lieluturismo.com.br/italia-classica-ago2027/",
+     "paises": "Itália",
+     "fora_do_pedido": false
+    }
+   ]
+  },
+  "D-INI-OUT-DEZ27": {
+   "caminho": "data",
+   "perfil": "INI",
+   "periodo": "Out–Dez/27",
+   "cards": [
+    {
+     "id_site": 907,
+     "roteiro": "Espanha do Sul",
+     "saida": "14/out/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-out2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 977,
+     "roteiro": "Espanha do Sul",
+     "saida": "20/set/2027",
+     "dias": 14,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-set2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": true,
+     "aviso": "Saída próxima ao período"
+    },
+    {
+     "id_site": 861,
+     "roteiro": "Europa do Leste",
+     "saida": "08/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Saída fora do período que você escolheu"
+    },
+    {
+     "id_site": 825,
+     "roteiro": "Europa do Leste: Cidades Imperiais",
+     "saida": "10/jun/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Europa do Leste pelas Cidades Imperiais",
+     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-jun2027/",
+     "paises": "Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Saída fora do período que você escolheu"
+    },
+    {
+     "id_site": 905,
+     "roteiro": "Turquia com Chios",
+     "saida": "05/ago/2027",
+     "dias": 11,
+     "selo": null,
+     "nome_site": "Turquia com Capadócia e Ilha Grega Chios",
+     "link": "https://lieluturismo.com.br/turquia-com-chios-ago2027/",
+     "paises": "Grécia e Turquia",
+     "fora_do_pedido": true,
+     "aviso": "Saída próxima ao período que você escolheu"
+    },
+    {
+     "id_site": 935,
+     "roteiro": "Itália Clássica",
+     "saida": "07/ago/2027",
+     "dias": 12,
+     "selo": null,
+     "nome_site": "Itália Clássica – De Roma a Veneza pela Toscana",
+     "link": "https://lieluturismo.com.br/italia-classica-ago2027/",
+     "paises": "Itália",
+     "fora_do_pedido": true,
+     "aviso": "Saída próxima ao período que você escolheu"
+    }
+   ]
+  },
+  "D-INI-FLEX": {
+   "caminho": "data",
+   "perfil": "INI",
+   "periodo": "Flexível",
+   "cards": [
+    {
+     "id_site": 804,
+     "roteiro": "Espanha do Sul",
+     "saida": "04/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 870,
+     "roteiro": "Espanha do Sul e Marrocos",
+     "saida": "08/abr/2027",
+     "dias": 23,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul e Marrocos - de Gaudí ao Saara, com acampamento no deserto",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-e-marrocos-2027/",
+     "paises": "Espanha e Marrocos",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 861,
+     "roteiro": "Europa do Leste",
+     "saida": "08/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 825,
+     "roteiro": "Europa do Leste: Cidades Imperiais",
+     "saida": "10/jun/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Europa do Leste pelas Cidades Imperiais",
+     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-jun2027/",
+     "paises": "Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 905,
+     "roteiro": "Turquia com Chios",
+     "saida": "05/ago/2027",
+     "dias": 11,
+     "selo": null,
+     "nome_site": "Turquia com Capadócia e Ilha Grega Chios",
+     "link": "https://lieluturismo.com.br/turquia-com-chios-ago2027/",
+     "paises": "Grécia e Turquia",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 812,
+     "roteiro": "Portugal com Compostela",
+     "saida": "08/mai/2027",
+     "dias": 12,
+     "selo": null,
+     "nome_site": "Portugal com Santiago de Compostela - Entre sabores, história e encantos",
+     "link": "https://lieluturismo.com.br/portugal-e-compostela-2027/",
+     "paises": "Espanha e Portugal",
+     "fora_do_pedido": false
+    }
+   ]
+  },
+  "V-INI-T1": {
+   "caminho": "valor",
+   "perfil": "INI",
+   "pacote": "T",
+   "faixa": "Até R$ 20 mil",
+   "cards": [
+    {
+     "id_site": 812,
+     "roteiro": "Portugal com Compostela",
+     "saida": "08/mai/2027",
+     "dias": 12,
+     "selo": null,
+     "nome_site": "Portugal com Santiago de Compostela - Entre sabores, história e encantos",
+     "link": "https://lieluturismo.com.br/portugal-e-compostela-2027/",
+     "paises": "Espanha e Portugal",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 804,
+     "roteiro": "Espanha do Sul",
+     "saida": "04/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": true,
+     "aviso": "Acima da sua faixa"
+    },
+    {
+     "id_site": 861,
+     "roteiro": "Europa do Leste",
+     "saida": "08/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 825,
+     "roteiro": "Europa do Leste: Cidades Imperiais",
+     "saida": "10/jun/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Europa do Leste pelas Cidades Imperiais",
+     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-jun2027/",
+     "paises": "Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 815,
+     "roteiro": "Turquia com Chios",
+     "saida": "07/mai/2027",
+     "dias": 13,
+     "selo": null,
+     "nome_site": "Turquia com Capadócia e Ilha Grega Chios",
+     "link": "https://lieluturismo.com.br/turquia-com-chios-mai2027/",
+     "paises": "Grécia e Turquia",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 879,
+     "roteiro": "Itália Clássica",
+     "saida": "09/abr/2027",
+     "dias": 11,
+     "selo": null,
+     "nome_site": "Itália Clássica – De Roma a Veneza pela Toscana",
+     "link": "https://lieluturismo.com.br/italia-do-norte-abr2027/",
+     "paises": "Itália",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    }
+   ]
+  },
+  "V-INI-T2": {
+   "caminho": "valor",
+   "perfil": "INI",
+   "pacote": "T",
+   "faixa": "De R$ 20 mil a R$ 25 mil",
+   "cards": [
+    {
+     "id_site": 825,
+     "roteiro": "Europa do Leste: Cidades Imperiais",
+     "saida": "10/jun/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Europa do Leste pelas Cidades Imperiais",
+     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-jun2027/",
+     "paises": "Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 804,
+     "roteiro": "Espanha do Sul",
+     "saida": "04/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da sua faixa"
+    },
+    {
+     "id_site": 861,
+     "roteiro": "Europa do Leste",
+     "saida": "08/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 815,
+     "roteiro": "Turquia com Chios",
+     "saida": "07/mai/2027",
+     "dias": 13,
+     "selo": null,
+     "nome_site": "Turquia com Capadócia e Ilha Grega Chios",
+     "link": "https://lieluturismo.com.br/turquia-com-chios-mai2027/",
+     "paises": "Grécia e Turquia",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 879,
+     "roteiro": "Itália Clássica",
+     "saida": "09/abr/2027",
+     "dias": 11,
+     "selo": null,
+     "nome_site": "Itália Clássica – De Roma a Veneza pela Toscana",
+     "link": "https://lieluturismo.com.br/italia-do-norte-abr2027/",
+     "paises": "Itália",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 884,
+     "roteiro": "Encantos da Itália",
+     "saida": "19/abr/2027",
+     "dias": 12,
+     "selo": null,
+     "nome_site": "Encantos da Itália",
+     "link": "https://lieluturismo.com.br/italia-do-norte-19abr2027/",
+     "paises": "Itália",
+     "fora_do_pedido": false
+    }
+   ]
+  },
+  "V-INI-T3": {
+   "caminho": "valor",
+   "perfil": "INI",
+   "pacote": "T",
+   "faixa": "De R$ 25 mil a R$ 30 mil",
+   "cards": [
+    {
+     "id_site": 804,
+     "roteiro": "Espanha do Sul",
+     "saida": "04/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 886,
+     "roteiro": "Espanha do Sul",
+     "saida": "08/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - para quem já conhece Barcelona",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-08abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 861,
+     "roteiro": "Europa do Leste",
+     "saida": "08/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 869,
+     "roteiro": "Europa do Leste: Cidades Imperiais",
+     "saida": "21/abr/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Europa do Leste pelas Cidades Imperiais",
+     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-21abr2027/",
+     "paises": "Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 929,
+     "roteiro": "Encantos da Itália",
+     "saida": "08/mai/2027",
+     "dias": 13,
+     "selo": null,
+     "nome_site": "Encantos da Itália",
+     "link": "https://lieluturismo.com.br/encantos-da-italia-08mai2027/",
+     "paises": "Itália",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 867,
+     "roteiro": "Keukenhof",
+     "saida": "01/abr/2027",
+     "dias": 15,
+     "selo": "Voo direto",
+     "nome_site": "Keukenhof – Uma Primavera entre Flores, Champanhe e Canais",
+     "link": "https://lieluturismo.com.br/keukenhof-01abr2027/",
+     "paises": "Alemanha, Bélgica, França, Holanda e Luxemburgo",
+     "fora_do_pedido": false
+    }
+   ]
+  },
+  "V-INI-T4": {
+   "caminho": "valor",
+   "perfil": "INI",
+   "pacote": "T",
+   "faixa": "Acima de R$ 30 mil",
+   "cards": [
+    {
+     "id_site": 870,
+     "roteiro": "Espanha do Sul e Marrocos",
+     "saida": "08/abr/2027",
+     "dias": 23,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul e Marrocos - de Gaudí ao Saara, com acampamento no deserto",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-e-marrocos-2027/",
+     "paises": "Espanha e Marrocos",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 885,
+     "roteiro": "Espanha do Sul e Marrocos",
+     "saida": "02/mai/2027",
+     "dias": 23,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul e Marrocos - de Gaudí ao Saara, com acampamento no deserto (para quem já conhece Barcelona)",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-e-marrocos-mai2027/",
+     "paises": "Espanha e Marrocos",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 861,
+     "roteiro": "Europa do Leste",
+     "saida": "08/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco abaixo da faixa que você escolheu"
+    },
+    {
+     "id_site": 877,
+     "roteiro": "Europa do Leste",
+     "saida": "06/abr/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-06abr2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 792,
+     "roteiro": "Carnaval em Veneza",
+     "saida": "03/fev/2027",
+     "dias": 12,
+     "selo": "Lançamento",
+     "nome_site": "Itália – Carnaval em Veneza - Lombardia, Emília-Romagna e Vêneto",
+     "link": "https://lieluturismo.com.br/italia-carnaval-veneza-2027/",
+     "paises": "Itália",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 875,
+     "roteiro": "Keukenhof",
+     "saida": "18/abr/2027",
+     "dias": 15,
+     "selo": null,
+     "nome_site": "Keukenhof – Uma Primavera entre Flores, Champanhe e Canais",
+     "link": "https://lieluturismo.com.br/keukenhof-18abr2027/",
+     "paises": "Alemanha, Bélgica, França, Holanda e Luxemburgo",
+     "fora_do_pedido": false
+    }
+   ]
+  },
+  "V-INI-A1": {
+   "caminho": "valor",
+   "perfil": "INI",
+   "pacote": "A",
+   "faixa": "Até R$ 20 mil",
+   "cards": [
+    {
+     "id_site": 861,
+     "roteiro": "Europa do Leste",
+     "saida": "08/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 804,
+     "roteiro": "Espanha do Sul",
+     "saida": "04/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": true,
+     "aviso": "Acima da sua faixa"
+    },
+    {
+     "id_site": 825,
+     "roteiro": "Europa do Leste: Cidades Imperiais",
+     "saida": "10/jun/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Europa do Leste pelas Cidades Imperiais",
+     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-jun2027/",
+     "paises": "Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 812,
+     "roteiro": "Portugal com Compostela",
+     "saida": "08/mai/2027",
+     "dias": 12,
+     "selo": null,
+     "nome_site": "Portugal com Santiago de Compostela - Entre sabores, história e encantos",
+     "link": "https://lieluturismo.com.br/portugal-e-compostela-2027/",
+     "paises": "Espanha e Portugal",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 815,
+     "roteiro": "Turquia com Chios",
+     "saida": "07/mai/2027",
+     "dias": 13,
+     "selo": null,
+     "nome_site": "Turquia com Capadócia e Ilha Grega Chios",
+     "link": "https://lieluturismo.com.br/turquia-com-chios-mai2027/",
+     "paises": "Grécia e Turquia",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 879,
+     "roteiro": "Itália Clássica",
+     "saida": "09/abr/2027",
+     "dias": 11,
+     "selo": null,
+     "nome_site": "Itália Clássica – De Roma a Veneza pela Toscana",
+     "link": "https://lieluturismo.com.br/italia-do-norte-abr2027/",
+     "paises": "Itália",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    }
+   ]
+  },
+  "V-INI-A2": {
+   "caminho": "valor",
+   "perfil": "INI",
+   "pacote": "A",
+   "faixa": "De R$ 20 mil a R$ 30 mil",
+   "cards": [
+    {
+     "id_site": 861,
+     "roteiro": "Europa do Leste",
+     "saida": "08/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 804,
+     "roteiro": "Espanha do Sul",
+     "saida": "04/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da sua faixa"
+    },
+    {
+     "id_site": 825,
+     "roteiro": "Europa do Leste: Cidades Imperiais",
+     "saida": "10/jun/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Europa do Leste pelas Cidades Imperiais",
+     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-jun2027/",
+     "paises": "Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 812,
+     "roteiro": "Portugal com Compostela",
+     "saida": "08/mai/2027",
+     "dias": 12,
+     "selo": null,
+     "nome_site": "Portugal com Santiago de Compostela - Entre sabores, história e encantos",
+     "link": "https://lieluturismo.com.br/portugal-e-compostela-2027/",
+     "paises": "Espanha e Portugal",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 815,
+     "roteiro": "Turquia com Chios",
+     "saida": "07/mai/2027",
+     "dias": 13,
+     "selo": null,
+     "nome_site": "Turquia com Capadócia e Ilha Grega Chios",
+     "link": "https://lieluturismo.com.br/turquia-com-chios-mai2027/",
+     "paises": "Grécia e Turquia",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 879,
+     "roteiro": "Itália Clássica",
+     "saida": "09/abr/2027",
+     "dias": 11,
+     "selo": null,
+     "nome_site": "Itália Clássica – De Roma a Veneza pela Toscana",
+     "link": "https://lieluturismo.com.br/italia-do-norte-abr2027/",
+     "paises": "Itália",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    }
+   ]
+  },
+  "V-INI-A3": {
+   "caminho": "valor",
+   "perfil": "INI",
+   "pacote": "A",
+   "faixa": "De R$ 30 mil a R$ 40 mil",
+   "cards": [
+    {
+     "id_site": 804,
+     "roteiro": "Espanha do Sul",
+     "saida": "04/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 886,
+     "roteiro": "Espanha do Sul",
+     "saida": "08/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - para quem já conhece Barcelona",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-08abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 861,
+     "roteiro": "Europa do Leste",
+     "saida": "08/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 825,
+     "roteiro": "Europa do Leste: Cidades Imperiais",
+     "saida": "10/jun/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Europa do Leste pelas Cidades Imperiais",
+     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-jun2027/",
+     "paises": "Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 812,
+     "roteiro": "Portugal com Compostela",
+     "saida": "08/mai/2027",
+     "dias": 12,
+     "selo": null,
+     "nome_site": "Portugal com Santiago de Compostela - Entre sabores, história e encantos",
+     "link": "https://lieluturismo.com.br/portugal-e-compostela-2027/",
+     "paises": "Espanha e Portugal",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 815,
+     "roteiro": "Turquia com Chios",
+     "saida": "07/mai/2027",
+     "dias": 13,
+     "selo": null,
+     "nome_site": "Turquia com Capadócia e Ilha Grega Chios",
+     "link": "https://lieluturismo.com.br/turquia-com-chios-mai2027/",
+     "paises": "Grécia e Turquia",
+     "fora_do_pedido": false
+    }
+   ]
+  },
+  "V-INI-A4": {
+   "caminho": "valor",
+   "perfil": "INI",
+   "pacote": "A",
+   "faixa": "Acima de R$ 40 mil",
+   "cards": [
+    {
+     "id_site": 870,
+     "roteiro": "Espanha do Sul e Marrocos",
+     "saida": "08/abr/2027",
+     "dias": 23,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul e Marrocos - de Gaudí ao Saara, com acampamento no deserto",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-e-marrocos-2027/",
+     "paises": "Espanha e Marrocos",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 885,
+     "roteiro": "Espanha do Sul e Marrocos",
+     "saida": "02/mai/2027",
+     "dias": 23,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul e Marrocos - de Gaudí ao Saara, com acampamento no deserto (para quem já conhece Barcelona)",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-e-marrocos-mai2027/",
+     "paises": "Espanha e Marrocos",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 861,
+     "roteiro": "Europa do Leste",
+     "saida": "08/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco abaixo da faixa que você escolheu"
+    },
+    {
+     "id_site": 877,
+     "roteiro": "Europa do Leste",
+     "saida": "06/abr/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-06abr2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 867,
+     "roteiro": "Keukenhof",
+     "saida": "01/abr/2027",
+     "dias": 15,
+     "selo": "Voo direto",
+     "nome_site": "Keukenhof – Uma Primavera entre Flores, Champanhe e Canais",
+     "link": "https://lieluturismo.com.br/keukenhof-01abr2027/",
+     "paises": "Alemanha, Bélgica, França, Holanda e Luxemburgo",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 881,
+     "roteiro": "6 países",
+     "saida": "07/abr/2027",
+     "dias": 17,
+     "selo": null,
+     "nome_site": "6 países - Os Encantos dos Alpes Europeus",
+     "link": "https://lieluturismo.com.br/6paises-abr2027/",
+     "paises": "Alemanha, Áustria, França, Itália, Liechtenstein e Suíça",
+     "fora_do_pedido": false
+    }
+   ]
+  },
+  "D-INT-JAN-MAR27": {
+   "caminho": "data",
+   "perfil": "INT",
+   "periodo": "Jan–Mar/27",
+   "cards": [
+    {
+     "id_site": 861,
+     "roteiro": "Europa do Leste",
+     "saida": "08/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 804,
+     "roteiro": "Espanha do Sul",
+     "saida": "04/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": true,
+     "aviso": "Saída próxima ao período"
+    },
+    {
+     "id_site": 825,
+     "roteiro": "Europa do Leste: Cidades Imperiais",
+     "saida": "10/jun/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Europa do Leste pelas Cidades Imperiais",
+     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-jun2027/",
+     "paises": "Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Saída fora do período que você escolheu"
+    },
+    {
+     "id_site": 887,
+     "roteiro": "Turquia com Chios e 3 noites na Capadócia",
+     "saida": "09/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Turquia com Capadócia e Ilha Grega Chios - com 3 noites na Capadócia",
+     "link": "https://lieluturismo.com.br/turquia-com-chios-09mar2027/",
+     "paises": "Grécia e Turquia",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 792,
+     "roteiro": "Carnaval em Veneza",
+     "saida": "03/fev/2027",
+     "dias": 12,
+     "selo": "Lançamento",
+     "nome_site": "Itália – Carnaval em Veneza - Lombardia, Emília-Romagna e Vêneto",
+     "link": "https://lieluturismo.com.br/italia-carnaval-veneza-2027/",
+     "paises": "Itália",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 909,
+     "roteiro": "China Continental",
+     "saida": "16/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "China Continental – Grande Muralha, Guerreiros de Terracota e Tradições Shaolin (Iniciando por Pequim)",
+     "link": "https://lieluturismo.com.br/china-continental-16mar2027/",
+     "paises": "China",
+     "fora_do_pedido": false
+    }
+   ]
+  },
+  "D-INT-ABR-JUN27": {
+   "caminho": "data",
+   "perfil": "INT",
+   "periodo": "Abr–Jun/27",
+   "cards": [
+    {
+     "id_site": 804,
+     "roteiro": "Espanha do Sul",
+     "saida": "04/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 870,
+     "roteiro": "Espanha do Sul e Marrocos",
+     "saida": "08/abr/2027",
+     "dias": 23,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul e Marrocos - de Gaudí ao Saara, com acampamento no deserto",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-e-marrocos-2027/",
+     "paises": "Espanha e Marrocos",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 861,
+     "roteiro": "Europa do Leste",
+     "saida": "08/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Saída fora do período que você escolheu"
+    },
+    {
+     "id_site": 825,
+     "roteiro": "Europa do Leste: Cidades Imperiais",
+     "saida": "10/jun/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Europa do Leste pelas Cidades Imperiais",
+     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-jun2027/",
+     "paises": "Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 812,
+     "roteiro": "Portugal com Compostela",
+     "saida": "08/mai/2027",
+     "dias": 12,
+     "selo": null,
+     "nome_site": "Portugal com Santiago de Compostela - Entre sabores, história e encantos",
+     "link": "https://lieluturismo.com.br/portugal-e-compostela-2027/",
+     "paises": "Espanha e Portugal",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 815,
+     "roteiro": "Turquia com Chios",
+     "saida": "07/mai/2027",
+     "dias": 13,
+     "selo": null,
+     "nome_site": "Turquia com Capadócia e Ilha Grega Chios",
+     "link": "https://lieluturismo.com.br/turquia-com-chios-mai2027/",
+     "paises": "Grécia e Turquia",
+     "fora_do_pedido": false
+    }
+   ]
+  },
+  "D-INT-JUL-SET27": {
+   "caminho": "data",
+   "perfil": "INT",
+   "periodo": "Jul–Set/27",
+   "cards": [
+    {
+     "id_site": 977,
+     "roteiro": "Espanha do Sul",
+     "saida": "20/set/2027",
+     "dias": 14,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-set2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 907,
+     "roteiro": "Espanha do Sul",
+     "saida": "14/out/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-out2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": true,
+     "aviso": "Saída próxima ao período"
+    },
+    {
+     "id_site": 861,
+     "roteiro": "Europa do Leste",
+     "saida": "08/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Saída fora do período que você escolheu"
+    },
+    {
+     "id_site": 825,
+     "roteiro": "Europa do Leste: Cidades Imperiais",
+     "saida": "10/jun/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Europa do Leste pelas Cidades Imperiais",
+     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-jun2027/",
+     "paises": "Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Saída fora do período que você escolheu"
+    },
+    {
+     "id_site": 905,
+     "roteiro": "Turquia com Chios",
+     "saida": "05/ago/2027",
+     "dias": 11,
+     "selo": null,
+     "nome_site": "Turquia com Capadócia e Ilha Grega Chios",
+     "link": "https://lieluturismo.com.br/turquia-com-chios-ago2027/",
+     "paises": "Grécia e Turquia",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 935,
+     "roteiro": "Itália Clássica",
+     "saida": "07/ago/2027",
+     "dias": 12,
+     "selo": null,
+     "nome_site": "Itália Clássica – De Roma a Veneza pela Toscana",
+     "link": "https://lieluturismo.com.br/italia-classica-ago2027/",
+     "paises": "Itália",
+     "fora_do_pedido": false
+    }
+   ]
+  },
+  "D-INT-OUT-DEZ27": {
+   "caminho": "data",
+   "perfil": "INT",
+   "periodo": "Out–Dez/27",
+   "cards": [
+    {
+     "id_site": 907,
+     "roteiro": "Espanha do Sul",
+     "saida": "14/out/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-out2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 977,
+     "roteiro": "Espanha do Sul",
+     "saida": "20/set/2027",
+     "dias": 14,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-set2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": true,
+     "aviso": "Saída próxima ao período"
+    },
+    {
+     "id_site": 861,
+     "roteiro": "Europa do Leste",
+     "saida": "08/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Saída fora do período que você escolheu"
+    },
+    {
+     "id_site": 825,
+     "roteiro": "Europa do Leste: Cidades Imperiais",
+     "saida": "10/jun/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Europa do Leste pelas Cidades Imperiais",
+     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-jun2027/",
+     "paises": "Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Saída fora do período que você escolheu"
+    },
+    {
+     "id_site": 905,
+     "roteiro": "Turquia com Chios",
+     "saida": "05/ago/2027",
+     "dias": 11,
+     "selo": null,
+     "nome_site": "Turquia com Capadócia e Ilha Grega Chios",
+     "link": "https://lieluturismo.com.br/turquia-com-chios-ago2027/",
+     "paises": "Grécia e Turquia",
+     "fora_do_pedido": true,
+     "aviso": "Saída próxima ao período que você escolheu"
+    },
+    {
+     "id_site": 935,
+     "roteiro": "Itália Clássica",
+     "saida": "07/ago/2027",
+     "dias": 12,
+     "selo": null,
+     "nome_site": "Itália Clássica – De Roma a Veneza pela Toscana",
+     "link": "https://lieluturismo.com.br/italia-classica-ago2027/",
+     "paises": "Itália",
+     "fora_do_pedido": true,
+     "aviso": "Saída próxima ao período que você escolheu"
+    }
+   ]
+  },
+  "D-INT-FLEX": {
+   "caminho": "data",
+   "perfil": "INT",
+   "periodo": "Flexível",
+   "cards": [
+    {
+     "id_site": 804,
+     "roteiro": "Espanha do Sul",
+     "saida": "04/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 870,
+     "roteiro": "Espanha do Sul e Marrocos",
+     "saida": "08/abr/2027",
+     "dias": 23,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul e Marrocos - de Gaudí ao Saara, com acampamento no deserto",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-e-marrocos-2027/",
+     "paises": "Espanha e Marrocos",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 861,
+     "roteiro": "Europa do Leste",
+     "saida": "08/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 825,
+     "roteiro": "Europa do Leste: Cidades Imperiais",
+     "saida": "10/jun/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Europa do Leste pelas Cidades Imperiais",
+     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-jun2027/",
+     "paises": "Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 905,
+     "roteiro": "Turquia com Chios",
+     "saida": "05/ago/2027",
+     "dias": 11,
+     "selo": null,
+     "nome_site": "Turquia com Capadócia e Ilha Grega Chios",
+     "link": "https://lieluturismo.com.br/turquia-com-chios-ago2027/",
+     "paises": "Grécia e Turquia",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 812,
+     "roteiro": "Portugal com Compostela",
+     "saida": "08/mai/2027",
+     "dias": 12,
+     "selo": null,
+     "nome_site": "Portugal com Santiago de Compostela - Entre sabores, história e encantos",
+     "link": "https://lieluturismo.com.br/portugal-e-compostela-2027/",
+     "paises": "Espanha e Portugal",
+     "fora_do_pedido": false
+    }
+   ]
+  },
+  "V-INT-T1": {
+   "caminho": "valor",
+   "perfil": "INT",
+   "pacote": "T",
+   "faixa": "Até R$ 20 mil",
+   "cards": [
+    {
+     "id_site": 812,
+     "roteiro": "Portugal com Compostela",
+     "saida": "08/mai/2027",
+     "dias": 12,
+     "selo": null,
+     "nome_site": "Portugal com Santiago de Compostela - Entre sabores, história e encantos",
+     "link": "https://lieluturismo.com.br/portugal-e-compostela-2027/",
+     "paises": "Espanha e Portugal",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 804,
+     "roteiro": "Espanha do Sul",
+     "saida": "04/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": true,
+     "aviso": "Acima da sua faixa"
+    },
+    {
+     "id_site": 861,
+     "roteiro": "Europa do Leste",
+     "saida": "08/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 825,
+     "roteiro": "Europa do Leste: Cidades Imperiais",
+     "saida": "10/jun/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Europa do Leste pelas Cidades Imperiais",
+     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-jun2027/",
+     "paises": "Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 815,
+     "roteiro": "Turquia com Chios",
+     "saida": "07/mai/2027",
+     "dias": 13,
+     "selo": null,
+     "nome_site": "Turquia com Capadócia e Ilha Grega Chios",
+     "link": "https://lieluturismo.com.br/turquia-com-chios-mai2027/",
+     "paises": "Grécia e Turquia",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 879,
+     "roteiro": "Itália Clássica",
+     "saida": "09/abr/2027",
+     "dias": 11,
+     "selo": null,
+     "nome_site": "Itália Clássica – De Roma a Veneza pela Toscana",
+     "link": "https://lieluturismo.com.br/italia-do-norte-abr2027/",
+     "paises": "Itália",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    }
+   ]
+  },
+  "V-INT-T2": {
+   "caminho": "valor",
+   "perfil": "INT",
+   "pacote": "T",
+   "faixa": "De R$ 20 mil a R$ 25 mil",
+   "cards": [
+    {
+     "id_site": 825,
+     "roteiro": "Europa do Leste: Cidades Imperiais",
+     "saida": "10/jun/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Europa do Leste pelas Cidades Imperiais",
+     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-jun2027/",
+     "paises": "Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 804,
+     "roteiro": "Espanha do Sul",
+     "saida": "04/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da sua faixa"
+    },
+    {
+     "id_site": 861,
+     "roteiro": "Europa do Leste",
+     "saida": "08/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 815,
+     "roteiro": "Turquia com Chios",
+     "saida": "07/mai/2027",
+     "dias": 13,
+     "selo": null,
+     "nome_site": "Turquia com Capadócia e Ilha Grega Chios",
+     "link": "https://lieluturismo.com.br/turquia-com-chios-mai2027/",
+     "paises": "Grécia e Turquia",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 879,
+     "roteiro": "Itália Clássica",
+     "saida": "09/abr/2027",
+     "dias": 11,
+     "selo": null,
+     "nome_site": "Itália Clássica – De Roma a Veneza pela Toscana",
+     "link": "https://lieluturismo.com.br/italia-do-norte-abr2027/",
+     "paises": "Itália",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 884,
+     "roteiro": "Encantos da Itália",
+     "saida": "19/abr/2027",
+     "dias": 12,
+     "selo": null,
+     "nome_site": "Encantos da Itália",
+     "link": "https://lieluturismo.com.br/italia-do-norte-19abr2027/",
+     "paises": "Itália",
+     "fora_do_pedido": false
+    }
+   ]
+  },
+  "V-INT-T3": {
+   "caminho": "valor",
+   "perfil": "INT",
+   "pacote": "T",
+   "faixa": "De R$ 25 mil a R$ 30 mil",
+   "cards": [
+    {
+     "id_site": 804,
+     "roteiro": "Espanha do Sul",
+     "saida": "04/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 886,
+     "roteiro": "Espanha do Sul",
+     "saida": "08/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - para quem já conhece Barcelona",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-08abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 861,
+     "roteiro": "Europa do Leste",
+     "saida": "08/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 869,
+     "roteiro": "Europa do Leste: Cidades Imperiais",
+     "saida": "21/abr/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Europa do Leste pelas Cidades Imperiais",
+     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-21abr2027/",
+     "paises": "Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 929,
+     "roteiro": "Encantos da Itália",
+     "saida": "08/mai/2027",
+     "dias": 13,
+     "selo": null,
+     "nome_site": "Encantos da Itália",
+     "link": "https://lieluturismo.com.br/encantos-da-italia-08mai2027/",
+     "paises": "Itália",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 895,
+     "roteiro": "Belezas do Sul da Itália",
+     "saida": "17/abr/2027",
+     "dias": 12,
+     "selo": null,
+     "nome_site": "Belezas do Sul da Itália – Costa Amalfitana, Capri, Puglia e muito mais",
+     "link": "https://lieluturismo.com.br/italia-do-sul-abr2027/",
+     "paises": "Itália",
+     "fora_do_pedido": false
+    }
+   ]
+  },
+  "V-INT-T4": {
+   "caminho": "valor",
+   "perfil": "INT",
+   "pacote": "T",
+   "faixa": "Acima de R$ 30 mil",
+   "cards": [
+    {
+     "id_site": 870,
+     "roteiro": "Espanha do Sul e Marrocos",
+     "saida": "08/abr/2027",
+     "dias": 23,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul e Marrocos - de Gaudí ao Saara, com acampamento no deserto",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-e-marrocos-2027/",
+     "paises": "Espanha e Marrocos",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 885,
+     "roteiro": "Espanha do Sul e Marrocos",
+     "saida": "02/mai/2027",
+     "dias": 23,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul e Marrocos - de Gaudí ao Saara, com acampamento no deserto (para quem já conhece Barcelona)",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-e-marrocos-mai2027/",
+     "paises": "Espanha e Marrocos",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 861,
+     "roteiro": "Europa do Leste",
+     "saida": "08/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco abaixo da faixa que você escolheu"
+    },
+    {
+     "id_site": 877,
+     "roteiro": "Europa do Leste",
+     "saida": "06/abr/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-06abr2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 792,
+     "roteiro": "Carnaval em Veneza",
+     "saida": "03/fev/2027",
+     "dias": 12,
+     "selo": "Lançamento",
+     "nome_site": "Itália – Carnaval em Veneza - Lombardia, Emília-Romagna e Vêneto",
+     "link": "https://lieluturismo.com.br/italia-carnaval-veneza-2027/",
+     "paises": "Itália",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 875,
+     "roteiro": "Keukenhof",
+     "saida": "18/abr/2027",
+     "dias": 15,
+     "selo": null,
+     "nome_site": "Keukenhof – Uma Primavera entre Flores, Champanhe e Canais",
+     "link": "https://lieluturismo.com.br/keukenhof-18abr2027/",
+     "paises": "Alemanha, Bélgica, França, Holanda e Luxemburgo",
+     "fora_do_pedido": false
+    }
+   ]
+  },
+  "V-INT-A1": {
+   "caminho": "valor",
+   "perfil": "INT",
+   "pacote": "A",
+   "faixa": "Até R$ 20 mil",
+   "cards": [
+    {
+     "id_site": 861,
+     "roteiro": "Europa do Leste",
+     "saida": "08/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 804,
+     "roteiro": "Espanha do Sul",
+     "saida": "04/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": true,
+     "aviso": "Acima da sua faixa"
+    },
+    {
+     "id_site": 825,
+     "roteiro": "Europa do Leste: Cidades Imperiais",
+     "saida": "10/jun/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Europa do Leste pelas Cidades Imperiais",
+     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-jun2027/",
+     "paises": "Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 812,
+     "roteiro": "Portugal com Compostela",
+     "saida": "08/mai/2027",
+     "dias": 12,
+     "selo": null,
+     "nome_site": "Portugal com Santiago de Compostela - Entre sabores, história e encantos",
+     "link": "https://lieluturismo.com.br/portugal-e-compostela-2027/",
+     "paises": "Espanha e Portugal",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 815,
+     "roteiro": "Turquia com Chios",
+     "saida": "07/mai/2027",
+     "dias": 13,
+     "selo": null,
+     "nome_site": "Turquia com Capadócia e Ilha Grega Chios",
+     "link": "https://lieluturismo.com.br/turquia-com-chios-mai2027/",
+     "paises": "Grécia e Turquia",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 879,
+     "roteiro": "Itália Clássica",
+     "saida": "09/abr/2027",
+     "dias": 11,
+     "selo": null,
+     "nome_site": "Itália Clássica – De Roma a Veneza pela Toscana",
+     "link": "https://lieluturismo.com.br/italia-do-norte-abr2027/",
+     "paises": "Itália",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    }
+   ]
+  },
+  "V-INT-A2": {
+   "caminho": "valor",
+   "perfil": "INT",
+   "pacote": "A",
+   "faixa": "De R$ 20 mil a R$ 30 mil",
+   "cards": [
+    {
+     "id_site": 861,
+     "roteiro": "Europa do Leste",
+     "saida": "08/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 804,
+     "roteiro": "Espanha do Sul",
+     "saida": "04/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da sua faixa"
+    },
+    {
+     "id_site": 825,
+     "roteiro": "Europa do Leste: Cidades Imperiais",
+     "saida": "10/jun/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Europa do Leste pelas Cidades Imperiais",
+     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-jun2027/",
+     "paises": "Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 812,
+     "roteiro": "Portugal com Compostela",
+     "saida": "08/mai/2027",
+     "dias": 12,
+     "selo": null,
+     "nome_site": "Portugal com Santiago de Compostela - Entre sabores, história e encantos",
+     "link": "https://lieluturismo.com.br/portugal-e-compostela-2027/",
+     "paises": "Espanha e Portugal",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 815,
+     "roteiro": "Turquia com Chios",
+     "saida": "07/mai/2027",
+     "dias": 13,
+     "selo": null,
+     "nome_site": "Turquia com Capadócia e Ilha Grega Chios",
+     "link": "https://lieluturismo.com.br/turquia-com-chios-mai2027/",
+     "paises": "Grécia e Turquia",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 879,
+     "roteiro": "Itália Clássica",
+     "saida": "09/abr/2027",
+     "dias": 11,
+     "selo": null,
+     "nome_site": "Itália Clássica – De Roma a Veneza pela Toscana",
+     "link": "https://lieluturismo.com.br/italia-do-norte-abr2027/",
+     "paises": "Itália",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    }
+   ]
+  },
+  "V-INT-A3": {
+   "caminho": "valor",
+   "perfil": "INT",
+   "pacote": "A",
+   "faixa": "De R$ 30 mil a R$ 40 mil",
+   "cards": [
+    {
+     "id_site": 804,
+     "roteiro": "Espanha do Sul",
+     "saida": "04/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 886,
+     "roteiro": "Espanha do Sul",
+     "saida": "08/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - para quem já conhece Barcelona",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-08abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 861,
+     "roteiro": "Europa do Leste",
+     "saida": "08/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 825,
+     "roteiro": "Europa do Leste: Cidades Imperiais",
+     "saida": "10/jun/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Europa do Leste pelas Cidades Imperiais",
+     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-jun2027/",
+     "paises": "Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 812,
+     "roteiro": "Portugal com Compostela",
+     "saida": "08/mai/2027",
+     "dias": 12,
+     "selo": null,
+     "nome_site": "Portugal com Santiago de Compostela - Entre sabores, história e encantos",
+     "link": "https://lieluturismo.com.br/portugal-e-compostela-2027/",
+     "paises": "Espanha e Portugal",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 815,
+     "roteiro": "Turquia com Chios",
+     "saida": "07/mai/2027",
+     "dias": 13,
+     "selo": null,
+     "nome_site": "Turquia com Capadócia e Ilha Grega Chios",
+     "link": "https://lieluturismo.com.br/turquia-com-chios-mai2027/",
+     "paises": "Grécia e Turquia",
+     "fora_do_pedido": false
+    }
+   ]
+  },
+  "V-INT-A4": {
+   "caminho": "valor",
+   "perfil": "INT",
+   "pacote": "A",
+   "faixa": "Acima de R$ 40 mil",
+   "cards": [
+    {
+     "id_site": 870,
+     "roteiro": "Espanha do Sul e Marrocos",
+     "saida": "08/abr/2027",
+     "dias": 23,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul e Marrocos - de Gaudí ao Saara, com acampamento no deserto",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-e-marrocos-2027/",
+     "paises": "Espanha e Marrocos",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 885,
+     "roteiro": "Espanha do Sul e Marrocos",
+     "saida": "02/mai/2027",
+     "dias": 23,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul e Marrocos - de Gaudí ao Saara, com acampamento no deserto (para quem já conhece Barcelona)",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-e-marrocos-mai2027/",
+     "paises": "Espanha e Marrocos",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 861,
+     "roteiro": "Europa do Leste",
+     "saida": "08/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-mar2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco abaixo da faixa que você escolheu"
+    },
+    {
+     "id_site": 877,
+     "roteiro": "Europa do Leste",
+     "saida": "06/abr/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "Europa do Leste",
+     "link": "https://lieluturismo.com.br/europa-do-leste-06abr2027/",
+     "paises": "Alemanha, Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 867,
+     "roteiro": "Keukenhof",
+     "saida": "01/abr/2027",
+     "dias": 15,
+     "selo": "Voo direto",
+     "nome_site": "Keukenhof – Uma Primavera entre Flores, Champanhe e Canais",
+     "link": "https://lieluturismo.com.br/keukenhof-01abr2027/",
+     "paises": "Alemanha, Bélgica, França, Holanda e Luxemburgo",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 872,
+     "roteiro": "Tunísia",
+     "saida": "02/abr/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Tunísia - O Exotismo da Costa Mediterrânea",
+     "link": "https://lieluturismo.com.br/tunisia-abr2027/",
+     "paises": "Tunísia",
+     "fora_do_pedido": false
+    }
+   ]
+  },
+  "D-EXP-JAN-MAR27": {
+   "caminho": "data",
+   "perfil": "EXP",
+   "periodo": "Jan–Mar/27",
+   "cards": [
+    {
+     "id_site": 909,
+     "roteiro": "China Continental",
+     "saida": "16/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "China Continental – Grande Muralha, Guerreiros de Terracota e Tradições Shaolin (Iniciando por Pequim)",
+     "link": "https://lieluturismo.com.br/china-continental-16mar2027/",
+     "paises": "China",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 804,
+     "roteiro": "Espanha do Sul",
+     "saida": "04/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": true,
+     "aviso": "Saída próxima ao período"
+    },
+    {
+     "id_site": 798,
+     "roteiro": "Tailândia",
+     "saida": "19/jan/2027",
+     "dias": 17,
+     "selo": null,
+     "nome_site": "Tailândia – De Bangkok ao Triângulo Dourado e às Praias de Phuket",
+     "link": "https://lieluturismo.com.br/tailandia-jan2027/",
+     "paises": "Tailândia",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 800,
+     "roteiro": "Uma Mistura de China",
+     "saida": "16/mar/2027",
+     "dias": 20,
+     "selo": "Lançamento",
+     "nome_site": "Uma Mistura de China - Tradição, Cultura e Natureza em 1 só roteiro",
+     "link": "https://lieluturismo.com.br/china-mistura-16mar2027/",
+     "paises": "China",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 883,
+     "roteiro": "China Novos Encantos e Tesouros (Leshan)",
+     "saida": "25/mar/2027",
+     "dias": 20,
+     "selo": null,
+     "nome_site": "China - Novos Encantos e Tesouros com Leshan, Pandas, Montanhas de Avatar e Cidades do Futuro",
+     "link": "https://lieluturismo.com.br/china-novos-encantos-leshan-mar2027/",
+     "paises": "China",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 860,
+     "roteiro": "Japão Essencial em Flor (cerejeiras)",
+     "saida": "30/mar/2027",
+     "dias": 17,
+     "selo": null,
+     "nome_site": "Japão Essencial em Flor – Cerejeiras, Tradições e Monte Fuji",
+     "link": "https://lieluturismo.com.br/japao-essencial-nas-cerejeiras-mar2027/",
+     "paises": "Japão",
+     "fora_do_pedido": false
+    }
+   ]
+  },
+  "D-EXP-ABR-JUN27": {
+   "caminho": "data",
+   "perfil": "EXP",
+   "periodo": "Abr–Jun/27",
+   "cards": [
+    {
+     "id_site": 804,
+     "roteiro": "Espanha do Sul",
+     "saida": "04/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 870,
+     "roteiro": "Espanha do Sul e Marrocos",
+     "saida": "08/abr/2027",
+     "dias": 23,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul e Marrocos - de Gaudí ao Saara, com acampamento no deserto",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-e-marrocos-2027/",
+     "paises": "Espanha e Marrocos",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 821,
+     "roteiro": "Emirados Árabes",
+     "saida": "11/jun/2027",
+     "dias": 13,
+     "selo": null,
+     "nome_site": "Emirados Árabes – Entre Mesquitas, Arranha-céus e Dunas",
+     "link": "https://lieluturismo.com.br/dubai-jun2027/",
+     "paises": "Abu Dhabi, Dubai e Sharjah",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 872,
+     "roteiro": "Tunísia",
+     "saida": "02/abr/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Tunísia - O Exotismo da Costa Mediterrânea",
+     "link": "https://lieluturismo.com.br/tunisia-abr2027/",
+     "paises": "Tunísia",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 920,
+     "roteiro": "Bulgária e Romênia",
+     "saida": "28/mai/2027",
+     "dias": 17,
+     "selo": "Lançamento",
+     "nome_site": "Bulgária e Romênia – Dos Mosteiros da Bulgária aos Castelos da Transilvânia",
+     "link": "https://lieluturismo.com.br/bulgaria-e-romenia-mai2027/",
+     "paises": "Bulgária e Romênia",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 867,
+     "roteiro": "Keukenhof",
+     "saida": "01/abr/2027",
+     "dias": 15,
+     "selo": "Voo direto",
+     "nome_site": "Keukenhof – Uma Primavera entre Flores, Champanhe e Canais",
+     "link": "https://lieluturismo.com.br/keukenhof-01abr2027/",
+     "paises": "Alemanha, Bélgica, França, Holanda e Luxemburgo",
+     "fora_do_pedido": false
+    }
+   ]
+  },
+  "D-EXP-JUL-SET27": {
+   "caminho": "data",
+   "perfil": "EXP",
+   "periodo": "Jul–Set/27",
+   "cards": [
+    {
+     "id_site": 977,
+     "roteiro": "Espanha do Sul",
+     "saida": "20/set/2027",
+     "dias": 14,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-set2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 907,
+     "roteiro": "Espanha do Sul",
+     "saida": "14/out/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-out2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": true,
+     "aviso": "Saída próxima ao período"
+    },
+    {
+     "id_site": 936,
+     "roteiro": "Suíça (Glacier Express)",
+     "saida": "03/ago/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Suíça com Trem Glacier Express",
+     "link": "https://lieluturismo.com.br/suica-ago2027/",
+     "paises": "Suíça",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 954,
+     "roteiro": "Japão Essencial (verão)",
+     "saida": "12/jul/2027",
+     "dias": 15,
+     "selo": "Férias de julho",
+     "nome_site": "Japão Essencial – Paisagens de Verão, Tradições e Monte Fuji",
+     "link": "https://lieluturismo.com.br/japao-jul2027/",
+     "paises": "Japão",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 931,
+     "roteiro": "Escandinávia",
+     "saida": "19/jul/2027",
+     "dias": 18,
+     "selo": "Férias de julho",
+     "nome_site": "Escandinávia - Capitais Nórdicas e Fiordes",
+     "link": "https://lieluturismo.com.br/escandinavia-jul2027/",
+     "paises": "Dinamarca, Finlândia, Noruega e Suécia",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 821,
+     "roteiro": "Emirados Árabes",
+     "saida": "11/jun/2027",
+     "dias": 13,
+     "selo": null,
+     "nome_site": "Emirados Árabes – Entre Mesquitas, Arranha-céus e Dunas",
+     "link": "https://lieluturismo.com.br/dubai-jun2027/",
+     "paises": "Abu Dhabi, Dubai e Sharjah",
+     "fora_do_pedido": true,
+     "aviso": "Saída próxima ao período que você escolheu"
+    }
+   ]
+  },
+  "D-EXP-FLEX": {
+   "caminho": "data",
+   "perfil": "EXP",
+   "periodo": "Flexível",
+   "cards": [
+    {
+     "id_site": 804,
+     "roteiro": "Espanha do Sul",
+     "saida": "04/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 870,
+     "roteiro": "Espanha do Sul e Marrocos",
+     "saida": "08/abr/2027",
+     "dias": 23,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul e Marrocos - de Gaudí ao Saara, com acampamento no deserto",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-e-marrocos-2027/",
+     "paises": "Espanha e Marrocos",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 821,
+     "roteiro": "Emirados Árabes",
+     "saida": "11/jun/2027",
+     "dias": 13,
+     "selo": null,
+     "nome_site": "Emirados Árabes – Entre Mesquitas, Arranha-céus e Dunas",
+     "link": "https://lieluturismo.com.br/dubai-jun2027/",
+     "paises": "Abu Dhabi, Dubai e Sharjah",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 872,
+     "roteiro": "Tunísia",
+     "saida": "02/abr/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Tunísia - O Exotismo da Costa Mediterrânea",
+     "link": "https://lieluturismo.com.br/tunisia-abr2027/",
+     "paises": "Tunísia",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 920,
+     "roteiro": "Bulgária e Romênia",
+     "saida": "28/mai/2027",
+     "dias": 17,
+     "selo": "Lançamento",
+     "nome_site": "Bulgária e Romênia – Dos Mosteiros da Bulgária aos Castelos da Transilvânia",
+     "link": "https://lieluturismo.com.br/bulgaria-e-romenia-mai2027/",
+     "paises": "Bulgária e Romênia",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 867,
+     "roteiro": "Keukenhof",
+     "saida": "01/abr/2027",
+     "dias": 15,
+     "selo": "Voo direto",
+     "nome_site": "Keukenhof – Uma Primavera entre Flores, Champanhe e Canais",
+     "link": "https://lieluturismo.com.br/keukenhof-01abr2027/",
+     "paises": "Alemanha, Bélgica, França, Holanda e Luxemburgo",
+     "fora_do_pedido": false
+    }
+   ]
+  },
+  "V-EXP-T1": {
+   "caminho": "valor",
+   "perfil": "EXP",
+   "pacote": "T",
+   "faixa": "Até R$ 20 mil",
+   "cards": [
+    {
+     "id_site": 821,
+     "roteiro": "Emirados Árabes",
+     "saida": "11/jun/2027",
+     "dias": 13,
+     "selo": null,
+     "nome_site": "Emirados Árabes – Entre Mesquitas, Arranha-céus e Dunas",
+     "link": "https://lieluturismo.com.br/dubai-jun2027/",
+     "paises": "Abu Dhabi, Dubai e Sharjah",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 804,
+     "roteiro": "Espanha do Sul",
+     "saida": "04/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": true,
+     "aviso": "Acima da sua faixa"
+    },
+    {
+     "id_site": 872,
+     "roteiro": "Tunísia",
+     "saida": "02/abr/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Tunísia - O Exotismo da Costa Mediterrânea",
+     "link": "https://lieluturismo.com.br/tunisia-abr2027/",
+     "paises": "Tunísia",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 920,
+     "roteiro": "Bulgária e Romênia",
+     "saida": "28/mai/2027",
+     "dias": 17,
+     "selo": "Lançamento",
+     "nome_site": "Bulgária e Romênia – Dos Mosteiros da Bulgária aos Castelos da Transilvânia",
+     "link": "https://lieluturismo.com.br/bulgaria-e-romenia-mai2027/",
+     "paises": "Bulgária e Romênia",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 867,
+     "roteiro": "Keukenhof",
+     "saida": "01/abr/2027",
+     "dias": 15,
+     "selo": "Voo direto",
+     "nome_site": "Keukenhof – Uma Primavera entre Flores, Champanhe e Canais",
+     "link": "https://lieluturismo.com.br/keukenhof-01abr2027/",
+     "paises": "Alemanha, Bélgica, França, Holanda e Luxemburgo",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 892,
+     "roteiro": "Egito Espetacular",
+     "saida": "17/abr/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Egito Espetacular com Sharm El Sheikh, Templos e cruzeiro pelo Nilo",
+     "link": "https://lieluturismo.com.br/egito-espetacular-abr2027/",
+     "paises": "Egito",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    }
+   ]
+  },
+  "V-EXP-T2": {
+   "caminho": "valor",
+   "perfil": "EXP",
+   "pacote": "T",
+   "faixa": "De R$ 20 mil a R$ 25 mil",
+   "cards": [
+    {
+     "id_site": 821,
+     "roteiro": "Emirados Árabes",
+     "saida": "11/jun/2027",
+     "dias": 13,
+     "selo": null,
+     "nome_site": "Emirados Árabes – Entre Mesquitas, Arranha-céus e Dunas",
+     "link": "https://lieluturismo.com.br/dubai-jun2027/",
+     "paises": "Abu Dhabi, Dubai e Sharjah",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 804,
+     "roteiro": "Espanha do Sul",
+     "saida": "04/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da sua faixa"
+    },
+    {
+     "id_site": 872,
+     "roteiro": "Tunísia",
+     "saida": "02/abr/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Tunísia - O Exotismo da Costa Mediterrânea",
+     "link": "https://lieluturismo.com.br/tunisia-abr2027/",
+     "paises": "Tunísia",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 920,
+     "roteiro": "Bulgária e Romênia",
+     "saida": "28/mai/2027",
+     "dias": 17,
+     "selo": "Lançamento",
+     "nome_site": "Bulgária e Romênia – Dos Mosteiros da Bulgária aos Castelos da Transilvânia",
+     "link": "https://lieluturismo.com.br/bulgaria-e-romenia-mai2027/",
+     "paises": "Bulgária e Romênia",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 867,
+     "roteiro": "Keukenhof",
+     "saida": "01/abr/2027",
+     "dias": 15,
+     "selo": "Voo direto",
+     "nome_site": "Keukenhof – Uma Primavera entre Flores, Champanhe e Canais",
+     "link": "https://lieluturismo.com.br/keukenhof-01abr2027/",
+     "paises": "Alemanha, Bélgica, França, Holanda e Luxemburgo",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 892,
+     "roteiro": "Egito Espetacular",
+     "saida": "17/abr/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Egito Espetacular com Sharm El Sheikh, Templos e cruzeiro pelo Nilo",
+     "link": "https://lieluturismo.com.br/egito-espetacular-abr2027/",
+     "paises": "Egito",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    }
+   ]
+  },
+  "V-EXP-T3": {
+   "caminho": "valor",
+   "perfil": "EXP",
+   "pacote": "T",
+   "faixa": "De R$ 25 mil a R$ 30 mil",
+   "cards": [
+    {
+     "id_site": 804,
+     "roteiro": "Espanha do Sul",
+     "saida": "04/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 886,
+     "roteiro": "Espanha do Sul",
+     "saida": "08/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - para quem já conhece Barcelona",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-08abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 872,
+     "roteiro": "Tunísia",
+     "saida": "02/abr/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Tunísia - O Exotismo da Costa Mediterrânea",
+     "link": "https://lieluturismo.com.br/tunisia-abr2027/",
+     "paises": "Tunísia",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 920,
+     "roteiro": "Bulgária e Romênia",
+     "saida": "28/mai/2027",
+     "dias": 17,
+     "selo": "Lançamento",
+     "nome_site": "Bulgária e Romênia – Dos Mosteiros da Bulgária aos Castelos da Transilvânia",
+     "link": "https://lieluturismo.com.br/bulgaria-e-romenia-mai2027/",
+     "paises": "Bulgária e Romênia",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 867,
+     "roteiro": "Keukenhof",
+     "saida": "01/abr/2027",
+     "dias": 15,
+     "selo": "Voo direto",
+     "nome_site": "Keukenhof – Uma Primavera entre Flores, Champanhe e Canais",
+     "link": "https://lieluturismo.com.br/keukenhof-01abr2027/",
+     "paises": "Alemanha, Bélgica, França, Holanda e Luxemburgo",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 821,
+     "roteiro": "Emirados Árabes",
+     "saida": "11/jun/2027",
+     "dias": 13,
+     "selo": null,
+     "nome_site": "Emirados Árabes – Entre Mesquitas, Arranha-céus e Dunas",
+     "link": "https://lieluturismo.com.br/dubai-jun2027/",
+     "paises": "Abu Dhabi, Dubai e Sharjah",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco abaixo da faixa que você escolheu"
+    }
+   ]
+  },
+  "V-EXP-T4": {
+   "caminho": "valor",
+   "perfil": "EXP",
+   "pacote": "T",
+   "faixa": "Acima de R$ 30 mil",
+   "cards": [
+    {
+     "id_site": 870,
+     "roteiro": "Espanha do Sul e Marrocos",
+     "saida": "08/abr/2027",
+     "dias": 23,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul e Marrocos - de Gaudí ao Saara, com acampamento no deserto",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-e-marrocos-2027/",
+     "paises": "Espanha e Marrocos",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 885,
+     "roteiro": "Espanha do Sul e Marrocos",
+     "saida": "02/mai/2027",
+     "dias": 23,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul e Marrocos - de Gaudí ao Saara, com acampamento no deserto (para quem já conhece Barcelona)",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-e-marrocos-mai2027/",
+     "paises": "Espanha e Marrocos",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 875,
+     "roteiro": "Keukenhof",
+     "saida": "18/abr/2027",
+     "dias": 15,
+     "selo": null,
+     "nome_site": "Keukenhof – Uma Primavera entre Flores, Champanhe e Canais",
+     "link": "https://lieluturismo.com.br/keukenhof-18abr2027/",
+     "paises": "Alemanha, Bélgica, França, Holanda e Luxemburgo",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 892,
+     "roteiro": "Egito Espetacular",
+     "saida": "17/abr/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Egito Espetacular com Sharm El Sheikh, Templos e cruzeiro pelo Nilo",
+     "link": "https://lieluturismo.com.br/egito-espetacular-abr2027/",
+     "paises": "Egito",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 909,
+     "roteiro": "China Continental",
+     "saida": "16/mar/2027",
+     "dias": 16,
+     "selo": null,
+     "nome_site": "China Continental – Grande Muralha, Guerreiros de Terracota e Tradições Shaolin (Iniciando por Pequim)",
+     "link": "https://lieluturismo.com.br/china-continental-16mar2027/",
+     "paises": "China",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 913,
+     "roteiro": "Suíça (Glacier Express)",
+     "saida": "09/jun/2027",
+     "dias": 15,
+     "selo": null,
+     "nome_site": "Suíça com Trem Glacier Express",
+     "link": "https://lieluturismo.com.br/suica-09jun2027/",
+     "paises": "Suíça",
+     "fora_do_pedido": false
+    }
+   ]
+  },
+  "V-EXP-A1": {
+   "caminho": "valor",
+   "perfil": "EXP",
+   "pacote": "A",
+   "faixa": "Até R$ 20 mil",
+   "cards": [
+    {
+     "id_site": 821,
+     "roteiro": "Emirados Árabes",
+     "saida": "11/jun/2027",
+     "dias": 13,
+     "selo": null,
+     "nome_site": "Emirados Árabes – Entre Mesquitas, Arranha-céus e Dunas",
+     "link": "https://lieluturismo.com.br/dubai-jun2027/",
+     "paises": "Abu Dhabi, Dubai e Sharjah",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 804,
+     "roteiro": "Espanha do Sul",
+     "saida": "04/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": true,
+     "aviso": "Acima da sua faixa"
+    },
+    {
+     "id_site": 867,
+     "roteiro": "Keukenhof",
+     "saida": "01/abr/2027",
+     "dias": 15,
+     "selo": "Voo direto",
+     "nome_site": "Keukenhof – Uma Primavera entre Flores, Champanhe e Canais",
+     "link": "https://lieluturismo.com.br/keukenhof-01abr2027/",
+     "paises": "Alemanha, Bélgica, França, Holanda e Luxemburgo",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 872,
+     "roteiro": "Tunísia",
+     "saida": "02/abr/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Tunísia - O Exotismo da Costa Mediterrânea",
+     "link": "https://lieluturismo.com.br/tunisia-abr2027/",
+     "paises": "Tunísia",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 920,
+     "roteiro": "Bulgária e Romênia",
+     "saida": "28/mai/2027",
+     "dias": 17,
+     "selo": "Lançamento",
+     "nome_site": "Bulgária e Romênia – Dos Mosteiros da Bulgária aos Castelos da Transilvânia",
+     "link": "https://lieluturismo.com.br/bulgaria-e-romenia-mai2027/",
+     "paises": "Bulgária e Romênia",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 892,
+     "roteiro": "Egito Espetacular",
+     "saida": "17/abr/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Egito Espetacular com Sharm El Sheikh, Templos e cruzeiro pelo Nilo",
+     "link": "https://lieluturismo.com.br/egito-espetacular-abr2027/",
+     "paises": "Egito",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    }
+   ]
+  },
+  "V-EXP-A2": {
+   "caminho": "valor",
+   "perfil": "EXP",
+   "pacote": "A",
+   "faixa": "De R$ 20 mil a R$ 30 mil",
+   "cards": [
+    {
+     "id_site": 821,
+     "roteiro": "Emirados Árabes",
+     "saida": "11/jun/2027",
+     "dias": 13,
+     "selo": null,
+     "nome_site": "Emirados Árabes – Entre Mesquitas, Arranha-céus e Dunas",
+     "link": "https://lieluturismo.com.br/dubai-jun2027/",
+     "paises": "Abu Dhabi, Dubai e Sharjah",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 804,
+     "roteiro": "Espanha do Sul",
+     "saida": "04/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da sua faixa"
+    },
+    {
+     "id_site": 867,
+     "roteiro": "Keukenhof",
+     "saida": "01/abr/2027",
+     "dias": 15,
+     "selo": "Voo direto",
+     "nome_site": "Keukenhof – Uma Primavera entre Flores, Champanhe e Canais",
+     "link": "https://lieluturismo.com.br/keukenhof-01abr2027/",
+     "paises": "Alemanha, Bélgica, França, Holanda e Luxemburgo",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 872,
+     "roteiro": "Tunísia",
+     "saida": "02/abr/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Tunísia - O Exotismo da Costa Mediterrânea",
+     "link": "https://lieluturismo.com.br/tunisia-abr2027/",
+     "paises": "Tunísia",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 920,
+     "roteiro": "Bulgária e Romênia",
+     "saida": "28/mai/2027",
+     "dias": 17,
+     "selo": "Lançamento",
+     "nome_site": "Bulgária e Romênia – Dos Mosteiros da Bulgária aos Castelos da Transilvânia",
+     "link": "https://lieluturismo.com.br/bulgaria-e-romenia-mai2027/",
+     "paises": "Bulgária e Romênia",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 892,
+     "roteiro": "Egito Espetacular",
+     "saida": "17/abr/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Egito Espetacular com Sharm El Sheikh, Templos e cruzeiro pelo Nilo",
+     "link": "https://lieluturismo.com.br/egito-espetacular-abr2027/",
+     "paises": "Egito",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    }
+   ]
+  },
+  "V-EXP-A3": {
+   "caminho": "valor",
+   "perfil": "EXP",
+   "pacote": "A",
+   "faixa": "De R$ 30 mil a R$ 40 mil",
+   "cards": [
+    {
+     "id_site": 804,
+     "roteiro": "Espanha do Sul",
+     "saida": "04/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - das Obras de Gaudí aos Palácios Mouros e Tesouros do Mediterrâneo",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 886,
+     "roteiro": "Espanha do Sul",
+     "saida": "08/abr/2027",
+     "dias": 15,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul - para quem já conhece Barcelona",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-08abr2027/",
+     "paises": "Espanha",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 821,
+     "roteiro": "Emirados Árabes",
+     "saida": "11/jun/2027",
+     "dias": 13,
+     "selo": null,
+     "nome_site": "Emirados Árabes – Entre Mesquitas, Arranha-céus e Dunas",
+     "link": "https://lieluturismo.com.br/dubai-jun2027/",
+     "paises": "Abu Dhabi, Dubai e Sharjah",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 867,
+     "roteiro": "Keukenhof",
+     "saida": "01/abr/2027",
+     "dias": 15,
+     "selo": "Voo direto",
+     "nome_site": "Keukenhof – Uma Primavera entre Flores, Champanhe e Canais",
+     "link": "https://lieluturismo.com.br/keukenhof-01abr2027/",
+     "paises": "Alemanha, Bélgica, França, Holanda e Luxemburgo",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 872,
+     "roteiro": "Tunísia",
+     "saida": "02/abr/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Tunísia - O Exotismo da Costa Mediterrânea",
+     "link": "https://lieluturismo.com.br/tunisia-abr2027/",
+     "paises": "Tunísia",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    },
+    {
+     "id_site": 920,
+     "roteiro": "Bulgária e Romênia",
+     "saida": "28/mai/2027",
+     "dias": 17,
+     "selo": "Lançamento",
+     "nome_site": "Bulgária e Romênia – Dos Mosteiros da Bulgária aos Castelos da Transilvânia",
+     "link": "https://lieluturismo.com.br/bulgaria-e-romenia-mai2027/",
+     "paises": "Bulgária e Romênia",
+     "fora_do_pedido": true,
+     "aviso": "Um pouco acima da faixa que você escolheu"
+    }
+   ]
+  },
+  "V-EXP-A4": {
+   "caminho": "valor",
+   "perfil": "EXP",
+   "pacote": "A",
+   "faixa": "Acima de R$ 40 mil",
+   "cards": [
+    {
+     "id_site": 870,
+     "roteiro": "Espanha do Sul e Marrocos",
+     "saida": "08/abr/2027",
+     "dias": 23,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul e Marrocos - de Gaudí ao Saara, com acampamento no deserto",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-e-marrocos-2027/",
+     "paises": "Espanha e Marrocos",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 885,
+     "roteiro": "Espanha do Sul e Marrocos",
+     "saida": "02/mai/2027",
+     "dias": 23,
+     "selo": "Indicado para o seu perfil",
+     "nome_site": "Espanha do Sul e Marrocos - de Gaudí ao Saara, com acampamento no deserto (para quem já conhece Barcelona)",
+     "link": "https://lieluturismo.com.br/espanha-do-sul-e-marrocos-mai2027/",
+     "paises": "Espanha e Marrocos",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 867,
+     "roteiro": "Keukenhof",
+     "saida": "01/abr/2027",
+     "dias": 15,
+     "selo": "Voo direto",
+     "nome_site": "Keukenhof – Uma Primavera entre Flores, Champanhe e Canais",
+     "link": "https://lieluturismo.com.br/keukenhof-01abr2027/",
+     "paises": "Alemanha, Bélgica, França, Holanda e Luxemburgo",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 872,
+     "roteiro": "Tunísia",
+     "saida": "02/abr/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Tunísia - O Exotismo da Costa Mediterrânea",
+     "link": "https://lieluturismo.com.br/tunisia-abr2027/",
+     "paises": "Tunísia",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 920,
+     "roteiro": "Bulgária e Romênia",
+     "saida": "28/mai/2027",
+     "dias": 17,
+     "selo": "Lançamento",
+     "nome_site": "Bulgária e Romênia – Dos Mosteiros da Bulgária aos Castelos da Transilvânia",
+     "link": "https://lieluturismo.com.br/bulgaria-e-romenia-mai2027/",
+     "paises": "Bulgária e Romênia",
+     "fora_do_pedido": false
+    },
+    {
+     "id_site": 892,
+     "roteiro": "Egito Espetacular",
+     "saida": "17/abr/2027",
+     "dias": 14,
+     "selo": null,
+     "nome_site": "Egito Espetacular com Sharm El Sheikh, Templos e cruzeiro pelo Nilo",
+     "link": "https://lieluturismo.com.br/egito-espetacular-abr2027/",
+     "paises": "Egito",
+     "fora_do_pedido": false
+    }
+   ]
+  }
+ }
+}
