@@ -1,10 +1,10 @@
 {
  "versao": 2,
- "gerado_em": "2026-12-13",
- "v2_gerado_em": "2026-12-13",
- "fonte": "Tipo de Viajante V5 (Espanha do Sul): lista V2 de 2026-12-13 + saídas \"espanha-do-sul\" lidas no site da Lielu em 2026-12-13",
+ "gerado_em": "2026-12-15",
+ "v2_gerado_em": "2026-12-15",
+ "fonte": "Tipo de Viajante V5 (Espanha do Sul): lista V2 de 2026-12-15 + saídas \"espanha-do-sul\" lidas no site da Lielu em 2026-12-15",
  "regras": "V5 = V2 com indução para a Espanha do Sul em todos os perfis. Cartões 1 e 2 = Espanha do Sul se combina (a mais próxima no 1, outra no 2); se não combina, 1 = o que melhor combina e 2 = Espanha do Sul com aviso. Cartões 3 a 6 = os da V2, na ordem da V2. Selo \"Indicado para o seu perfil\" nas Espanhas do Sul dos cartões 1 e 2. Sem preço.",
- "versao_imagens": "202612132042",
+ "versao_imagens": "202612150150",
  "faixas": {
   "T-INI": [
    "Até R$ 20 mil",
@@ -616,13 +616,13 @@
      "aviso": "Um pouco abaixo da faixa que você escolheu"
     },
     {
-     "id_site": 869,
+     "id_site": 900,
      "roteiro": "Europa do Leste: Cidades Imperiais",
-     "saida": "21/abr/2027",
+     "saida": "19/mai/2027",
      "dias": 14,
      "selo": null,
      "nome_site": "Europa do Leste pelas Cidades Imperiais",
-     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-21abr2027/",
+     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-mai2027/",
      "paises": "Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
      "fora_do_pedido": false
     },
@@ -1011,13 +1011,13 @@
      "fora_do_pedido": false
     },
     {
-     "id_site": 867,
+     "id_site": 875,
      "roteiro": "Keukenhof",
-     "saida": "01/abr/2027",
+     "saida": "18/abr/2027",
      "dias": 15,
-     "selo": "Voo direto",
+     "selo": null,
      "nome_site": "Keukenhof – Uma Primavera entre Flores, Champanhe e Canais",
-     "link": "https://lieluturismo.com.br/keukenhof-01abr2027/",
+     "link": "https://lieluturismo.com.br/keukenhof-18abr2027/",
      "paises": "Alemanha, Bélgica, França, Holanda e Luxemburgo",
      "fora_do_pedido": false
     },
@@ -1605,13 +1605,13 @@
      "aviso": "Um pouco abaixo da faixa que você escolheu"
     },
     {
-     "id_site": 869,
+     "id_site": 900,
      "roteiro": "Europa do Leste: Cidades Imperiais",
-     "saida": "21/abr/2027",
+     "saida": "19/mai/2027",
      "dias": 14,
      "selo": null,
      "nome_site": "Europa do Leste pelas Cidades Imperiais",
-     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-21abr2027/",
+     "link": "https://lieluturismo.com.br/europa-do-leste-imperial-mai2027/",
      "paises": "Áustria, Eslováquia, Hungria, Polônia e República Tcheca",
      "fora_do_pedido": false
     },
@@ -2000,13 +2000,13 @@
      "fora_do_pedido": false
     },
     {
-     "id_site": 867,
+     "id_site": 875,
      "roteiro": "Keukenhof",
-     "saida": "01/abr/2027",
+     "saida": "18/abr/2027",
      "dias": 15,
-     "selo": "Voo direto",
+     "selo": null,
      "nome_site": "Keukenhof – Uma Primavera entre Flores, Champanhe e Canais",
-     "link": "https://lieluturismo.com.br/keukenhof-01abr2027/",
+     "link": "https://lieluturismo.com.br/keukenhof-18abr2027/",
      "paises": "Alemanha, Bélgica, França, Holanda e Luxemburgo",
      "fora_do_pedido": false
     },
@@ -2834,8 +2834,7 @@
      "nome_site": "Keukenhof – Uma Primavera entre Flores, Champanhe e Canais",
      "link": "https://lieluturismo.com.br/keukenhof-01abr2027/",
      "paises": "Alemanha, Bélgica, França, Holanda e Luxemburgo",
-     "fora_do_pedido": true,
-     "aviso": "Um pouco acima da faixa que você escolheu"
+     "fora_do_pedido": false
     },
     {
      "id_site": 872,
@@ -2892,13 +2891,13 @@
      "fora_do_pedido": false
     },
     {
-     "id_site": 867,
+     "id_site": 875,
      "roteiro": "Keukenhof",
-     "saida": "01/abr/2027",
+     "saida": "18/abr/2027",
      "dias": 15,
-     "selo": "Voo direto",
+     "selo": null,
      "nome_site": "Keukenhof – Uma Primavera entre Flores, Champanhe e Canais",
-     "link": "https://lieluturismo.com.br/keukenhof-01abr2027/",
+     "link": "https://lieluturismo.com.br/keukenhof-18abr2027/",
      "paises": "Alemanha, Bélgica, França, Holanda e Luxemburgo",
      "fora_do_pedido": false
     },
